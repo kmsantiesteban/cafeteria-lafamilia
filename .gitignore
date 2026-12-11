@@ -1,4 +1,6 @@
 .firebase/
+.agents/
+skills-lock.json
 node_modules/
 .DS_Store
 Thumbs.db

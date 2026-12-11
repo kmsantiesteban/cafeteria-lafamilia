@@ -6,6 +6,7 @@
       ".firebaserc",
       ".gitignore",
       "README.md",
+      "skills-lock.json",
       "**/.*",
       "**/.*/**",
       "**/node_modules/**"
